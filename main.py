@@ -18,7 +18,9 @@ from utils import *
 
 FEATURES = {'llama3_8b': 4096,
             'llama3_70b': 8192, 
-            'mistral_12b': 5120}
+            'mistral_12b': 5120,
+            'gemma_2b':  8192
+            }
 
 
 def init_seed(seed):

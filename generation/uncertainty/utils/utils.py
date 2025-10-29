@@ -20,7 +20,8 @@ BRIEF_PROMPTS = {
 MODELS = {
     'llama3_8b': 'meta-llama/Meta-Llama-3.1-8B',
     'llama3_70b': 'meta-llama/Llama-3.3-70B-Instruct',
-    'mistral_12b': 'mistralai/Mistral-Nemo-Instruct-2407'
+    'mistral_12b': 'mistralai/Mistral-Nemo-Instruct-2407', 
+    'gemma_2b' : 'google/gemma-2b'
 }
 
 
